@@ -7,8 +7,9 @@
 | [ADR-0001](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0001-Viscosity-and-Resolution) | 粘性を空気の約 17 倍に上げ、TRT、τ = 0.51、Δx = 0.125 mm で計算する | Accepted（M3 の前に見直す） |
 | [ADR-0002](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0002-Slit-Length) | スリットの長さは 10 mm とし、出口付近だけをモデルにする | Accepted |
 | [ADR-0003](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0003-Audio-Sources) | 音は流量の変化 dQ/dt から作り、仮想マイクは診断に使う | Accepted（2026-12-11 改訂） |
-| [ADR-0004](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0004-Drag-Layer) | 開放境界の手前に減速層を置く | Accepted（M2 の最初に確かめる） |
+| [ADR-0004](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0004-Drag-Layer) | 開放境界の手前に減速層を置く | Accepted |
 | [ADR-0005](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0005-Pressure-and-Opening) | M2 は差圧 2.8 kPa、開き 0〜2 mm で計算する | Accepted（仮の値） |
+| [ADR-0006](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0006-Moving-Walls) | 動く壁は partially saturated 法で計算し、1 セル傾ける | Accepted |
 
 ## 調査レポート
 
