@@ -2,6 +2,7 @@
 
 聴いたのは 1 人で、どの音かを知った状態で聴いている。
 感想は本人の言葉をそのまま、または縮めて載せた。
+全文は[おならレビュー全集](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/Listening-Reviews)にある。
 
 ## わかったこと
 

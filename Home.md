@@ -14,4 +14,5 @@
 ## 調査と試聴
 
 - [試聴の記録](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/Listening-Tests)（2026-12-11）
+- [おならレビュー全集](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/Listening-Reviews)（2026-12-11）
 - [おならの音の発生機構](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/Flatus-Sound-Mechanism)（2026-12-11）
