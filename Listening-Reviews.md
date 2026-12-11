@@ -2,6 +2,8 @@
 
 言葉は原文のままで、時刻は聴いた音声ファイルの中の位置を表す。
 音の条件と結果のまとめは[試聴の記録](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/Listening-Tests)にある。
+聴いた音は、各節の「音」のリンクから取得できる（GitHub 上では再生できず、ダウンロードになる）。
+ファイルの作り方は[`sounds/listening/`](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/tree/6211e348e855c98448c129c7fb59d4c8ba5be13b/sounds/listening)にある。
 
 > あと、自分で言うのも変だけど、わたしのおならレビュー、記録に残してもらえますか？
 > 後から笑い話にできそうなので
@@ -9,6 +11,7 @@
 ## 最初の音: 固定スリット
 
 壁が動かないスリットから、ガスを噴き出させた（Milestone 1）。
+音: [`0_m1_dqdt.wav`](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/6211e348e855c98448c129c7fb59d4c8ba5be13b/sounds/listening/0_m1_dqdt.wav)、[`0_m1_mic.wav`](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/6211e348e855c98448c129c7fb59d4c8ba5be13b/sounds/listening/0_m1_mic.wav)
 
 > まぁなんかおならみたいな音じゃなくてマイクが切れた時みたいなノイズですね。
 
@@ -18,6 +21,7 @@
 ## 第 1 回: 壁を動かしてみる
 
 14 通りの動きを、簡易モデルで音にした。
+音: [`1_aperture_trial.wav`](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/6211e348e855c98448c129c7fb59d4c8ba5be13b/sounds/listening/1_aperture_trial.wav)（このレビューの後に直した 0:16 の音は [`1_hiss_after_fix.wav`](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/6211e348e855c98448c129c7fb59d4c8ba5be13b/sounds/listening/1_hiss_after_fix.wav)）
 
 > 0:08がすごいおならっぽいですねw
 > 0:09はちょっと下痢の時の音みたいw
@@ -41,6 +45,8 @@
 
 ## 第 2 回: 効果を 1 つずつ足す
 
+音: [`2_aperture_trial2.wav`](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/6211e348e855c98448c129c7fb59d4c8ba5be13b/sounds/listening/2_aperture_trial2.wav)
+
 | 時刻 | 音 | レビュー |
 |---|---|---|
 | 0:00 | 規則的 | ただの電子音、ブザーに聞こえる |
@@ -62,6 +68,8 @@
 
 ## 第 3 回: いよいよ LBM
 
+音: [`3_m2_compare.wav`](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/6211e348e855c98448c129c7fb59d4c8ba5be13b/sounds/listening/3_m2_compare.wav)
+
 | 時刻 | 音 | レビュー |
 |---|---|---|
 | 0:00 | LBM、0.35 秒 | おならっぽい |
@@ -80,6 +88,8 @@
 カットした帯域はほとんどが計算上の雑音だったので、正体のわかる音に置き換えることにした。
 
 ## 第 4 回: シュー音というスパイス
+
+音: [`4_m2_hiss.wav`](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/6211e348e855c98448c129c7fb59d4c8ba5be13b/sounds/listening/4_m2_hiss.wav)
 
 | 時刻 | 音 | レビュー |
 |---|---|---|
