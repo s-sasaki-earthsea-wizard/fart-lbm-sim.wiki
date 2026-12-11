@@ -23,7 +23,7 @@
 
 ## 影響
 
-- **雑音は消えていない。** M2 の音の 5 kHz 以上は、ほとんどがこの雑音である（[README](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/296ddf5ae353362b928048add87079ea91d70fff/README.md#既知の制約m2)）。
+- **雑音は消えていない。** LBM の音の 5 kHz 以上は、ほとんどがこの雑音である。そこで音を作るときに、シュー音に置き換える（[ADR-0003](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0003-Audio-Sources)）。
 - **閉じたスリットは漏れない。** 壁を格子に合わせて止めると、固定スリットと同じ流量になる（`scripts/check_m2.py` で確認）。
 
 ## 見直す条件
