@@ -10,6 +10,7 @@
 | [ADR-0004](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0004-Drag-Layer) | 開放境界の手前に減速層を置く | Accepted |
 | [ADR-0005](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0005-Pressure-and-Opening) | M2 は差圧 2.8 kPa、開き 0〜2 mm で計算する | Accepted（仮の値） |
 | [ADR-0006](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0006-Moving-Walls) | 動く壁は partially saturated 法で計算し、1 セル傾ける | Accepted |
+| [ADR-0007](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/wiki/ADR-0007-Fart-Likeness-Score) | おならっぽさを、試聴に加えて AudioSet で学習した判定器のスコアでも評価する | Accepted（M3 の後に実施する） |
 
 ## 調査と試聴
 
