@@ -37,7 +37,8 @@ M3 の前に、おならっぽさを**音の特徴量**で表す。
 
 ## 判定器を試した結果（2026-12-17）
 
-AudioSet で学習した判定器（PANNs の CNN14）に、試聴済みの音と、公開データ FSD50K の実録音を通した（[#5](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/pull/5)、[数値](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/c32bdc4f7d022496f17587fe6b2fa4910ce6846d/docs/likeness/2s_noise/summary.json)）。
+AudioSet で学習した判定器（PANNs の CNN14）に、試聴済みの音と、公開データ FSD50K の実録音を通した（[#5](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/pull/5)）。
+下の表は、基準を決めた時点で感想のあった 29 本の結果である（[数値](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/c32bdc4f7d022496f17587fe6b2fa4910ce6846d/docs/likeness/2s_noise/summary.json)）。
 感想は、0（ブザー、電子音、雑音）、1（中間）、2（おならっぽい）の段階に直した。
 合うかどうかの基準は、採点の前に、段階 2 と 0 の AUC が 0.8 以上と決めた。
 
@@ -52,6 +53,10 @@ AudioSet で学習した判定器（PANNs の CNN14）に、試聴済みの音�
 - **試聴の感想とは合わなかった。** 基準に届かず、埋め込みの近さは偶然と区別できない。
 - **うちの音は、どれも実録音から遠い。** `Fart` の出力の中央値は、実録音のおならの 0.11 に対して、段階 2 でも 0.003 である。
 
+採点の後に、感想の無かった 10 本を聴いた本人が段階を付けた（名前と採点の結果を知った後で、盲検ではない）。
+39 本では、`Fart` の出力が 0.71、埋め込みの近さが 0.48 で、やはり基準に届かない（[数値](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/7c6db96096e39f163276818853bbe264492b2864/docs/likeness/2s_noise/summary.json)、[特徴量の表](https://github.com/s-sasaki-earthsea-wizard/fart-lbm-sim/blob/7c6db96096e39f163276818853bbe264492b2864/README.md#特徴量)）。
+同じ 39 本で、波高率は 0.95、脈動の強さは 0.82 で段階を分けたが、この 2 つは実録音のおならをほかの音から見分けない（0.52、0.62）。
+
 当初決めていた分岐では、「うちの音が、どれも 0 に近い」に当たる。
 その場合の代わりにしていた埋め込みの距離も、効かなかった。
 そこで、判定器でなく特徴量を先に使うことにした。
@@ -62,8 +67,8 @@ AudioSet で学習した判定器（PANNs の CNN14）に、試聴済みの音�
 | 対照は分かれるが、うちの音どうしは分かれない | 足切りにだけ使う |
 | うちの音が、どれも 0 に近い（**これに当たった**） | 判定器の出力は使わず、埋め込みの距離か、公開データで学習した判定器に切り替える |
 
-試聴した音は 29 本しかなく、独立でもない（第 4 回は第 3 回の 1 つの音の加工）。
-段階への直し方は、聴いた本人の確認を待っている。
+試聴した音は 39 本しかなく、独立でもない（第 4 回は第 3 回の 1 つの音の加工）。
+29 本の段階は、感想の言葉から付けた案で、聴いた本人は 10 本を書き足したときに変えなかった。
 
 ## 背景
 
